@@ -26,6 +26,12 @@ public final class Estudiante {
         if (distanciaCampusKm < 0) {
             throw new DatosEstudianteInvalidosException("La distancia no puede ser negativa.");
         }
+        if (gradoDiscapacidad < 0 || gradoDiscapacidad > 100) {
+            throw new DatosEstudianteInvalidosException("El grado de discapacidad debe estar entre 0 y 100.");
+        }
+        if (numeroHermanos < 0) {
+            throw new DatosEstudianteInvalidosException("El número de hermanos no puede ser negativo.");
+        }
 
         this.notaMedia = notaMedia;
         this.rentaFamiliar = rentaFamiliar;
