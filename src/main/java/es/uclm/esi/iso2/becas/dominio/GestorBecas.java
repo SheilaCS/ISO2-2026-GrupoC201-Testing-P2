@@ -19,7 +19,7 @@ public final class GestorBecas {
         }
 
         // 2. Beca de Residencia
-        if (estudiante.getNotaMedia() >= 6.5 && estudiante.getNotaMedia() <= 8.4
+        if (estudiante.getNotaMedia() >= 6.5 && estudiante.getNotaMedia() < 8.5
                 && estudiante.getRentaFamiliar().compareTo(RENTA_RESIDENCIA) < 0
                 && estudiante.getDistanciaCampusKm() > 50.0) {
             return TipoBeca.RESIDENCIA;
