@@ -4,7 +4,7 @@ Problema 2 de la segunda parte del trabajo teórico de Ingeniería del Software 
 
 Enunciado: [docs/T2_ESP_2026-27v1.1.pdf](docs/T2_ESP_2026-27v1.1.pdf)
 
-Paso 2: [Diseño de casos de prueba](docs/ISO2-2026-GrupoC201-Testing-P2.pdf)
+Paso 2: [Diseño de casos de prueba](https://github.com/SheilaCS/ISO2-2026-GrupoC201-Testing-P2/blob/800b1423575770f91e1c84d6505c4c46e107f2ed/docs/ISO2_2026_GrupoC201_Testing_P2.pdf)
 
 ## Reparto por pasos
 
