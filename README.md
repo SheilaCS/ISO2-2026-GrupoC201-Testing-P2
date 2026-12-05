@@ -3,6 +3,7 @@
 Problema 2 de la segunda parte del trabajo teórico de Ingeniería del Software II: **sistema de recomendación de becas universitarias**.
 
 Enunciado: [docs/T2_ESP_2026-27v1.1.pdf](docs/T2_ESP_2026-27v1.1.pdf)
+
 Paso 2: [Diseño de casos de prueba](docs/ISO2-2026-GrupoC201-Testing-P2.pdf)
 
 ## Reparto por pasos
